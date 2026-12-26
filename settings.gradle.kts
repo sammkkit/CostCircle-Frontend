@@ -20,4 +20,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "CostCircle"
-include(":app")
+include(":app", ":shared")
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
